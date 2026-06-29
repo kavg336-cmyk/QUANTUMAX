@@ -1,0 +1,8 @@
+{
+  "name": "Remix: QUANTUMAX",
+  "description": "A professional-grade real-time cryptocurrency exchange price and fee comparator, featuring automated cross-exchange arbitrage routing, multi-network swap execution, gas fee tracking, quantum-hardened CQC cryptographic signing simulation, and advanced risk-management portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

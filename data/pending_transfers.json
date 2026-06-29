@@ -1,0 +1,321 @@
+[
+  {
+    "id": "tx-fiat-sand-1676",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "5lqouiz",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_5LQOUIZ"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:56:56.906Z",
+    "updatedAt": "2026-06-29T11:56:56.916Z"
+  },
+  {
+    "id": "tx-fiat-sand-4206",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "aph9eth",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_APH9ETH"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:56:56.921Z",
+    "updatedAt": "2026-06-29T11:56:56.924Z"
+  },
+  {
+    "id": "tx-fiat-sand-7918",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "plh58l9",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_PLH58L9"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:57:14.820Z",
+    "updatedAt": "2026-06-29T11:57:14.829Z"
+  },
+  {
+    "id": "tx-fiat-sand-9840",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "5r24duv",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_5R24DUV"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:57:14.832Z",
+    "updatedAt": "2026-06-29T11:57:14.835Z"
+  },
+  {
+    "id": "tx-fiat-sand-9651",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "11w0cyo9",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_11W0CYO9"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:57:36.239Z",
+    "updatedAt": "2026-06-29T11:57:36.260Z"
+  },
+  {
+    "id": "tx-fiat-sand-6785",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "nig8mkt",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_NIG8MKT"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:57:36.264Z",
+    "updatedAt": "2026-06-29T11:57:36.267Z"
+  },
+  {
+    "id": "tx-fiat-sand-3440",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "bank",
+    "amount": 500,
+    "exchangeId": "kraken",
+    "metadata": {
+      "details": {
+        "iban": "DE89370400440532013000"
+      },
+      "sandboxMode": true,
+      "signatureHex": "45tbo5s",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_45TBO5S"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T11:57:36.270Z",
+    "updatedAt": "2026-06-29T11:57:36.273Z"
+  },
+  {
+    "id": "tx-fiat-sand-8567",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "o2php0u",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_O2PHP0U"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:12:35.080Z",
+    "updatedAt": "2026-06-29T12:12:35.091Z"
+  },
+  {
+    "id": "tx-fiat-sand-3351",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "67l1che",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_67L1CHE"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:12:35.095Z",
+    "updatedAt": "2026-06-29T12:12:35.097Z"
+  },
+  {
+    "id": "tx-fiat-sand-8857",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "bank",
+    "amount": 500,
+    "exchangeId": "binance",
+    "metadata": {
+      "details": {
+        "iban": "DE89370400440532013000"
+      },
+      "sandboxMode": true,
+      "signatureHex": "16s1ts04",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_16S1TS04"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:12:35.100Z",
+    "updatedAt": "2026-06-29T12:12:35.103Z"
+  },
+  {
+    "id": "tx-fiat-sand-9614",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "5vf8sb0",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_5VF8SB0"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:21:26.185Z",
+    "updatedAt": "2026-06-29T12:21:26.195Z"
+  },
+  {
+    "id": "tx-fiat-sand-3112",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "wbegv3t",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_WBEGV3T"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:21:26.199Z",
+    "updatedAt": "2026-06-29T12:21:26.202Z"
+  },
+  {
+    "id": "tx-fiat-sand-2567",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "bank",
+    "amount": 500,
+    "exchangeId": "kraken",
+    "metadata": {
+      "details": {
+        "iban": "DE89370400440532013000"
+      },
+      "sandboxMode": true,
+      "signatureHex": "55hkfqa",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_55HKFQA"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:21:26.205Z",
+    "updatedAt": "2026-06-29T12:21:26.208Z"
+  },
+  {
+    "id": "tx-fiat-sand-6152",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "evidpdm",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_EVIDPDM"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:28:09.245Z",
+    "updatedAt": "2026-06-29T12:28:09.257Z"
+  },
+  {
+    "id": "tx-fiat-sand-5308",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "ou4x6j3",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_OU4X6J3"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:28:09.262Z",
+    "updatedAt": "2026-06-29T12:28:09.266Z"
+  },
+  {
+    "id": "tx-fiat-sand-2213",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "bank",
+    "amount": 500,
+    "exchangeId": "kraken",
+    "metadata": {
+      "details": {
+        "iban": "DE89370400440532013000"
+      },
+      "sandboxMode": true,
+      "signatureHex": "14ha8di7",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_14HA8DI7"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:28:09.269Z",
+    "updatedAt": "2026-06-29T12:28:09.272Z"
+  },
+  {
+    "id": "tx-fiat-sand-6251",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "stripe",
+    "amount": 250,
+    "exchangeId": "binance",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "13z04nhk",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_13Z04NHK"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:36:35.125Z",
+    "updatedAt": "2026-06-29T12:36:35.137Z"
+  },
+  {
+    "id": "tx-fiat-sand-2655",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "klarna",
+    "amount": 350,
+    "exchangeId": "coinbase",
+    "metadata": {
+      "sandboxMode": true,
+      "signatureHex": "pcpvtkm",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_PCPVTKM"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:36:35.142Z",
+    "updatedAt": "2026-06-29T12:36:35.145Z"
+  },
+  {
+    "id": "tx-fiat-sand-1608",
+    "userId": "sandbox.demo@quantumax.io",
+    "action": "topup",
+    "method": "bank",
+    "amount": 500,
+    "exchangeId": "kraken",
+    "metadata": {
+      "details": {
+        "iban": "DE89370400440532013000"
+      },
+      "sandboxMode": true,
+      "signatureHex": "6vorhju",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_6VORHJU"
+    },
+    "status": "SUCCESS",
+    "createdAt": "2026-06-29T12:36:35.148Z",
+    "updatedAt": "2026-06-29T12:36:35.152Z"
+  }
+]

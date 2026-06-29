@@ -1,0 +1,700 @@
+[
+  {
+    "id": "adt-blk-171077",
+    "timestamp": "2026-06-29T11:28:52.311Z",
+    "userId": "system_genesis",
+    "eventType": "genesis",
+    "payload": {
+      "version": "1.0.0",
+      "detail": "Crypto Dynamic Vault reconciliation registry initialised."
+    },
+    "previousHash": "GENESIS_HASH",
+    "hash": "330bb0069fa311e69e1965d6b0e9ffe69906f1ec05069ddeca5a8741870b39bf",
+    "mac": "bb8d5d0ee333f72cefc7578b7b19e78fd9493bb909f49a4ea31782940e7bbe7d",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-897959",
+    "timestamp": "2026-06-29T11:56:56.906Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-1676",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_5LQOUIZ"
+    },
+    "previousHash": "330bb0069fa311e69e1965d6b0e9ffe69906f1ec05069ddeca5a8741870b39bf",
+    "hash": "3cc1131d480c79a1639f50e5ef2937c0dcc9a110e5a5648b18424f1297b20bcc",
+    "mac": "a135e176f9885b6fdfc1d4562127b1d52985360fcfd558a640af855d4b5b13ab",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-699608",
+    "timestamp": "2026-06-29T11:56:56.917Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-1676",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_159969",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "3cc1131d480c79a1639f50e5ef2937c0dcc9a110e5a5648b18424f1297b20bcc",
+    "hash": "d726ec58e53f0fb2489f189e7d1f891763b6483bca8579851b61b6501df49bb6",
+    "mac": "4654dfaf5c5ea53d55dc08261ad90c75ecbfa5e4a805504462453dd5dfbd5221",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-298093",
+    "timestamp": "2026-06-29T11:56:56.921Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-4206",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_APH9ETH"
+    },
+    "previousHash": "d726ec58e53f0fb2489f189e7d1f891763b6483bca8579851b61b6501df49bb6",
+    "hash": "26bb460fbed9d905847b68cee085edf0a628bbf90a551e237831aa32dbad3a18",
+    "mac": "19bb4a68ac7d490a16078d2bcc5471a01c8edf6b09182cbb7b403dea3d66054c",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-869118",
+    "timestamp": "2026-06-29T11:56:56.925Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-4206",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_429607",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "26bb460fbed9d905847b68cee085edf0a628bbf90a551e237831aa32dbad3a18",
+    "hash": "6f8a43c1ffdac8243132dd92ffb89f5b0b0571f9f68e383a92c6b443e71d95ec",
+    "mac": "74f49636e42b2c263613e3a7b4a1462dcf4428dc3e4605c82df535c31c093dea",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-412481",
+    "timestamp": "2026-06-29T11:57:14.820Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-7918",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_PLH58L9"
+    },
+    "previousHash": "6f8a43c1ffdac8243132dd92ffb89f5b0b0571f9f68e383a92c6b443e71d95ec",
+    "hash": "23ed63c15a284385408ec688fd2412fdc88c1397fec69db560bd4fbf5cade3b5",
+    "mac": "b5b59ee55397d493047c394718a3c977a555544c4fdee6b5eddff0a77f773420",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-401533",
+    "timestamp": "2026-06-29T11:57:14.830Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-7918",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_632226",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "23ed63c15a284385408ec688fd2412fdc88c1397fec69db560bd4fbf5cade3b5",
+    "hash": "761f1b0e7609c881c5f3f167c8eda593e11f9294a3c4778edc231f0d600b6140",
+    "mac": "932ff59e01a516834c9169f295abc70b47ddb98d592b5f64e512f7f351721b01",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-546993",
+    "timestamp": "2026-06-29T11:57:14.832Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-9840",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_5R24DUV"
+    },
+    "previousHash": "761f1b0e7609c881c5f3f167c8eda593e11f9294a3c4778edc231f0d600b6140",
+    "hash": "e4d8c6ff93081217732cc609b40fbc3785339031100c21dafe285e6346aedbe2",
+    "mac": "61864e83b002f5a37f8bbb3b00189139a52d49cc2fbeb708f391758ccfabd87b",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-259228",
+    "timestamp": "2026-06-29T11:57:14.836Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-9840",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_127959",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "e4d8c6ff93081217732cc609b40fbc3785339031100c21dafe285e6346aedbe2",
+    "hash": "6f099704341337414e9f9b6148755d4569c84733014e05591cbab3f465d6f371",
+    "mac": "fdf675d6a1a8d8af54e717ddd45efb4071ac049191dfddaf7907adb6d2edc081",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-875087",
+    "timestamp": "2026-06-29T11:57:36.239Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-9651",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_11W0CYO9"
+    },
+    "previousHash": "6f099704341337414e9f9b6148755d4569c84733014e05591cbab3f465d6f371",
+    "hash": "61722bd1c199e5f572a28ed5c589c46d7658ae2bed4a3cb7d3669a22b0ca5d5b",
+    "mac": "e77e71bdd77b5e22231043b29ad84da844fc2ed1a1c07fc12f851306c2586150",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-698769",
+    "timestamp": "2026-06-29T11:57:36.261Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-9651",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_548957",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "61722bd1c199e5f572a28ed5c589c46d7658ae2bed4a3cb7d3669a22b0ca5d5b",
+    "hash": "cbb4660cad80a603379af331a9d3ef25bd5da2dffe70be55711f4f387297d805",
+    "mac": "56bc8aa73fb010b3fe4207ac9bab86c1702a79afcd5bd2325264b8734f6ffa58",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-706034",
+    "timestamp": "2026-06-29T11:57:36.264Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-6785",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_NIG8MKT"
+    },
+    "previousHash": "cbb4660cad80a603379af331a9d3ef25bd5da2dffe70be55711f4f387297d805",
+    "hash": "1ce3c4b54dee67400f0e01905f290938a6da6eff5217fdbb0f837348ca70dcb1",
+    "mac": "d22bf00930282dbaaf93dc53cad733a242b8fbd9a0f4beb5afc94b1c9922f7c3",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-875037",
+    "timestamp": "2026-06-29T11:57:36.267Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-6785",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_296130",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "1ce3c4b54dee67400f0e01905f290938a6da6eff5217fdbb0f837348ca70dcb1",
+    "hash": "99b49b3cf01fefc0f76cb67a28361f4a2a0b3df9c4bee9dcf1f1f4d99052c086",
+    "mac": "a950f412696d3eefc5ac554ea9f3410575b7aab76c67d509d90702d751d55c97",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-639968",
+    "timestamp": "2026-06-29T11:57:36.270Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-3440",
+      "amount": 500,
+      "action": "topup",
+      "method": "bank",
+      "exchangeId": "kraken",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_45TBO5S"
+    },
+    "previousHash": "99b49b3cf01fefc0f76cb67a28361f4a2a0b3df9c4bee9dcf1f1f4d99052c086",
+    "hash": "158f4e28368abf8b5fc03f808e60cbac0cb1b14809ab5fd5a65782760c1b4e46",
+    "mac": "e1666c5b8b1b2516e0efc1a5d2bb0f4b6ba6cfe8048db465e6d7ad999dda7677",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-451574",
+    "timestamp": "2026-06-29T11:57:36.274Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-3440",
+      "provider": "IBAN Provider",
+      "externalEventId": "evt_iban_test_652489",
+      "amount": 500,
+      "exchangeId": "kraken",
+      "action": "topup"
+    },
+    "previousHash": "158f4e28368abf8b5fc03f808e60cbac0cb1b14809ab5fd5a65782760c1b4e46",
+    "hash": "7e24f91246679c90c08b45b3d36b1c26bc14fb7f751a093995e9b78c216a4f59",
+    "mac": "63376fdffdd6e011030f7d2d3ac40e8c63b10be1758ba8fb6af75764cdde1cb9",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-859378",
+    "timestamp": "2026-06-29T12:12:35.080Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-8567",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_O2PHP0U"
+    },
+    "previousHash": "7e24f91246679c90c08b45b3d36b1c26bc14fb7f751a093995e9b78c216a4f59",
+    "hash": "6d627224bc9455ba6c9d7056651ff308f4efcdf2417cfac77061a5a21b6be6a7",
+    "mac": "f46dfbf5ef9f501d44feb436ad2b8c30eb9fefa5bafaf63b329b8912ab07eadc",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-942651",
+    "timestamp": "2026-06-29T12:12:35.092Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-8567",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_861749",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "6d627224bc9455ba6c9d7056651ff308f4efcdf2417cfac77061a5a21b6be6a7",
+    "hash": "6c3569407a0b9b4f2614fed37787651dcee185928b61db3bdb88779c08359483",
+    "mac": "ddad50875c6297835b1cc6a30f9ef87b3a946067cf51d5e708984c171ee4dc4f",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-288787",
+    "timestamp": "2026-06-29T12:12:35.095Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-3351",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_67L1CHE"
+    },
+    "previousHash": "6c3569407a0b9b4f2614fed37787651dcee185928b61db3bdb88779c08359483",
+    "hash": "ff2b58c680224ff10e7148de91947c4c4f66bd28c3c783a1f3ca25693c535c40",
+    "mac": "9f465374543f5c84d6084e20f0a9033aa4addd1c72c5ee810cc35e8450d5cd89",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-745576",
+    "timestamp": "2026-06-29T12:12:35.098Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-3351",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_197506",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "ff2b58c680224ff10e7148de91947c4c4f66bd28c3c783a1f3ca25693c535c40",
+    "hash": "8b0997e38e3fd6881267bef0aa072497e2eb3b456b7ccea702911b0af41e7f34",
+    "mac": "a5c6ed0e94d12248d03bfc7a721e5c340b63eba963c72999abded65ae730645e",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-242802",
+    "timestamp": "2026-06-29T12:12:35.101Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-8857",
+      "amount": 500,
+      "action": "topup",
+      "method": "bank",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_16S1TS04"
+    },
+    "previousHash": "8b0997e38e3fd6881267bef0aa072497e2eb3b456b7ccea702911b0af41e7f34",
+    "hash": "6b5ee1e8b39f8aaddba2e5df9ed68682647f023f54a200b036307867b6ba5bc4",
+    "mac": "49672a50004d5a2777db9bffe5e90a35c363e04a767bdf0f8292f4e2f274a4a6",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-493040",
+    "timestamp": "2026-06-29T12:12:35.104Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-8857",
+      "provider": "IBAN Provider",
+      "externalEventId": "evt_iban_test_861642",
+      "amount": 500,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "6b5ee1e8b39f8aaddba2e5df9ed68682647f023f54a200b036307867b6ba5bc4",
+    "hash": "d761f73f764000722aa0aa0c9cc2aa583ecabd84158db3793e954e7ba1e5fb89",
+    "mac": "da5255d779784a87966782c503055661a71cd2510d2e6503e3a9a812df55b23b",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-718584",
+    "timestamp": "2026-06-29T12:21:26.186Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-9614",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_5VF8SB0"
+    },
+    "previousHash": "d761f73f764000722aa0aa0c9cc2aa583ecabd84158db3793e954e7ba1e5fb89",
+    "hash": "a9bd036e63c116531a73d00f7f558550e85e3cc0203b7d1db027492e56f39bd6",
+    "mac": "65d07518125cc4a28952d6e55d101320cae05fa731a5d73e90fa3fd4c9e7a8d1",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-187154",
+    "timestamp": "2026-06-29T12:21:26.196Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-9614",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_694404",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "a9bd036e63c116531a73d00f7f558550e85e3cc0203b7d1db027492e56f39bd6",
+    "hash": "49fcb595e97d3a2caf3eb1dca7aad8e9ab73153b4e7c913f134b5b781b6d1e48",
+    "mac": "a8e9f221fd60429335b4e4c7e4c22504457c3d03ae8f64ba4cff6c39bd2b226f",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-683930",
+    "timestamp": "2026-06-29T12:21:26.199Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-3112",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_WBEGV3T"
+    },
+    "previousHash": "49fcb595e97d3a2caf3eb1dca7aad8e9ab73153b4e7c913f134b5b781b6d1e48",
+    "hash": "8f06ec0e8d74174dd0f78f825d33a1aee4aee54e0ce395cc46ee033c0f5e6adb",
+    "mac": "e19f02fd29a65941a6cd2e77ebb1ecfbb4c9dfdb3480a742cfc7d24c72df855c",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-468042",
+    "timestamp": "2026-06-29T12:21:26.202Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-3112",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_113838",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "8f06ec0e8d74174dd0f78f825d33a1aee4aee54e0ce395cc46ee033c0f5e6adb",
+    "hash": "b623c441527ad77bffbb6cc19aca4b613a65f4dbbe481a70bb62e67a6795aad5",
+    "mac": "5fb272c7a6c3c67a827ba86760d4630ae5e30f742b5228e7f3bb317bbdba2534",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-715455",
+    "timestamp": "2026-06-29T12:21:26.205Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-2567",
+      "amount": 500,
+      "action": "topup",
+      "method": "bank",
+      "exchangeId": "kraken",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_55HKFQA"
+    },
+    "previousHash": "b623c441527ad77bffbb6cc19aca4b613a65f4dbbe481a70bb62e67a6795aad5",
+    "hash": "0606ff45dcba0ab38f54a9e20136d7ea6dfd23b3f982820c7171942e78184aa6",
+    "mac": "359d60720110315865af2eb9e203ebc38f81ddf98a80120fe822fd15719f42a4",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-489623",
+    "timestamp": "2026-06-29T12:21:26.209Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-2567",
+      "provider": "IBAN Provider",
+      "externalEventId": "evt_iban_test_657637",
+      "amount": 500,
+      "exchangeId": "kraken",
+      "action": "topup"
+    },
+    "previousHash": "0606ff45dcba0ab38f54a9e20136d7ea6dfd23b3f982820c7171942e78184aa6",
+    "hash": "0fb1af16c8215c634f285bf4d94622e4add77077d13a10924677a5aa03e56aae",
+    "mac": "25b757b69ed436daf91bfec3338b1c5ed14b6580ff40c0964ceb924f984984a4",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-277004",
+    "timestamp": "2026-06-29T12:28:09.245Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-6152",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_EVIDPDM"
+    },
+    "previousHash": "0fb1af16c8215c634f285bf4d94622e4add77077d13a10924677a5aa03e56aae",
+    "hash": "9d52f2ad761a7a16a9a29a5fc27546cad7d39d0d5c10992880f114f2e3176925",
+    "mac": "de40a52491c8daa214bfa5ab4765b70ded0f55d484fa07fb01af9b7068823450",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-383617",
+    "timestamp": "2026-06-29T12:28:09.259Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-6152",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_328408",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "9d52f2ad761a7a16a9a29a5fc27546cad7d39d0d5c10992880f114f2e3176925",
+    "hash": "9cce97ccb30c92193aae510a8fbbec782242d9b0d395a70b99fde5f87d250bf0",
+    "mac": "e856cf79a822a42de4800cb68cddd65be2c997eeb900a84b55d246c911cbefda",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-768777",
+    "timestamp": "2026-06-29T12:28:09.262Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-5308",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_OU4X6J3"
+    },
+    "previousHash": "9cce97ccb30c92193aae510a8fbbec782242d9b0d395a70b99fde5f87d250bf0",
+    "hash": "f454a9e09b88f2f5a0f9afaa204f3c8c9e46156d1ab6b7457f42f8b4f6f87c57",
+    "mac": "c3e4a4f5f8a4e815a1533f37cc865a76290d35dca685b0114b85cb3c0ab76919",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-337901",
+    "timestamp": "2026-06-29T12:28:09.266Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-5308",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_403559",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "f454a9e09b88f2f5a0f9afaa204f3c8c9e46156d1ab6b7457f42f8b4f6f87c57",
+    "hash": "172c860415e4082d5b21a155b160872a2456d2c3f220b0a125b56e35f22ec860",
+    "mac": "a17d9f7da37592055caf9e873b8b30775f3494e17505a3506f562e46d87840ed",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-143835",
+    "timestamp": "2026-06-29T12:28:09.269Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-2213",
+      "amount": 500,
+      "action": "topup",
+      "method": "bank",
+      "exchangeId": "kraken",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_14HA8DI7"
+    },
+    "previousHash": "172c860415e4082d5b21a155b160872a2456d2c3f220b0a125b56e35f22ec860",
+    "hash": "9444a35b2c132299a24020f86dc4045d269322d0dd4a87e784b3cc05fd25347f",
+    "mac": "54c1c73d30bc979cb52762450627645cc3c4a79058469d1a796e72dbcb1eb746",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-677108",
+    "timestamp": "2026-06-29T12:28:09.273Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-2213",
+      "provider": "IBAN Provider",
+      "externalEventId": "evt_iban_test_110297",
+      "amount": 500,
+      "exchangeId": "kraken",
+      "action": "topup"
+    },
+    "previousHash": "9444a35b2c132299a24020f86dc4045d269322d0dd4a87e784b3cc05fd25347f",
+    "hash": "a72686c21791330363a59b8e49b5f26a7d8e67177da3ffd03536dce92a01e96c",
+    "mac": "7ccfde23be41b4ee78d0b8b78060d88f07d360bbc40c902f412b66f1d4a9bb73",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-228714",
+    "timestamp": "2026-06-29T12:36:35.126Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-6251",
+      "amount": 250,
+      "action": "topup",
+      "method": "stripe",
+      "exchangeId": "binance",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_13Z04NHK"
+    },
+    "previousHash": "a72686c21791330363a59b8e49b5f26a7d8e67177da3ffd03536dce92a01e96c",
+    "hash": "7bd4116851658cb16d56bb79f639f21fb9125f62d5af1c6e28b5bbee20cf3aee",
+    "mac": "0062210ea787955e11ba29648fa6dad1f4888f2d47221095929e22c3d69457ac",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-251329",
+    "timestamp": "2026-06-29T12:36:35.139Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-6251",
+      "provider": "Stripe",
+      "externalEventId": "evt_stripe_test_293134",
+      "amount": 250,
+      "exchangeId": "binance",
+      "action": "topup"
+    },
+    "previousHash": "7bd4116851658cb16d56bb79f639f21fb9125f62d5af1c6e28b5bbee20cf3aee",
+    "hash": "46cdde620573f61271d02034a7e6d03e36b10170591dbf18a65fcc8801a7a7f7",
+    "mac": "01ca09e4e9eee9e39dda2fa3363bc0c9e1eba661415d3f4a114c6a9a6abe70a6",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-116118",
+    "timestamp": "2026-06-29T12:36:35.142Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-2655",
+      "amount": 350,
+      "action": "topup",
+      "method": "klarna",
+      "exchangeId": "coinbase",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_PCPVTKM"
+    },
+    "previousHash": "46cdde620573f61271d02034a7e6d03e36b10170591dbf18a65fcc8801a7a7f7",
+    "hash": "d5ea68e184863275aff38c4174ed8099150567c44e8e24a3d55653e8041ba335",
+    "mac": "9e577f3d936750e1c86b6315f751f969d1e30eec0f870e056221d84f67b112ac",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-770146",
+    "timestamp": "2026-06-29T12:36:35.146Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-2655",
+      "provider": "Klarna",
+      "externalEventId": "evt_klarna_test_386616",
+      "amount": 350,
+      "exchangeId": "coinbase",
+      "action": "topup"
+    },
+    "previousHash": "d5ea68e184863275aff38c4174ed8099150567c44e8e24a3d55653e8041ba335",
+    "hash": "4443d0df8ffe157214bdfefa276b68b1f74570ddf83f42c6f33d8834034952d8",
+    "mac": "aed8f758a57af72da01cf18e048557716e9907dae5c51af37f59927c11ece0df",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-947217",
+    "timestamp": "2026-06-29T12:36:35.149Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "transfer.pending_created",
+    "payload": {
+      "transactionId": "tx-fiat-sand-1608",
+      "amount": 500,
+      "action": "topup",
+      "method": "bank",
+      "exchangeId": "kraken",
+      "cqcSignature": "SANDBOX_ML_DSA_GATEWAY_6VORHJU"
+    },
+    "previousHash": "4443d0df8ffe157214bdfefa276b68b1f74570ddf83f42c6f33d8834034952d8",
+    "hash": "7a84b77bb880729f252d3d6a68724ce4e274d18c6b34c7fc2659dea230a220b7",
+    "mac": "1b453b7ef3805d5fac80d861f34617b61becf4ae4bb543e2dcc0dff9a981eb00",
+    "status": "VALIDATED"
+  },
+  {
+    "id": "adt-blk-695997",
+    "timestamp": "2026-06-29T12:36:35.152Z",
+    "userId": "sandbox.demo@quantumax.io",
+    "eventType": "webhook.verified_success",
+    "payload": {
+      "transactionId": "tx-fiat-sand-1608",
+      "provider": "IBAN Provider",
+      "externalEventId": "evt_iban_test_546874",
+      "amount": 500,
+      "exchangeId": "kraken",
+      "action": "topup"
+    },
+    "previousHash": "7a84b77bb880729f252d3d6a68724ce4e274d18c6b34c7fc2659dea230a220b7",
+    "hash": "9507c66ae93c9bc3f1a2b320d35074722786fbf105663128527f7575c0d50879",
+    "mac": "6a4c1da477eb89d1008f0904dc8e9da7477811c2df3ebbe917dc919f67c49e38",
+    "status": "VALIDATED"
+  }
+]
